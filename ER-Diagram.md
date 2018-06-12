@@ -1,1 +1,1 @@
-![](https://lh5.googleusercontent.com/Zj_kEQTchdYSyBaTDtoHqkwUdCreMC_VV9Top4tSD3K-82suAFXCZAa9iD1jD28TO9DFPW7ai3QGmQ=w1920-h984)
+![](https://raw.githubusercontent.com/ivocat/testguru/task5/app/assets/images/ER_diagram.png)
