@@ -1,1 +1,1 @@
-![](/images/ER_diagram.png)
+[[/images/ER_diagram.png|ER diagram]]
