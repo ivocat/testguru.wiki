@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/ivocat/testguru/task5/app/assets/images/ER_diagram.png)
+![](/images/ER_diagram.png)
